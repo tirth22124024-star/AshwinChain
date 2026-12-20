@@ -1,0 +1,6 @@
+{
+  "name": "VaultChain Private Ledger",
+  "description": "Private permissioned blockchain node console with real-time transaction monitoring, ECDSA wallet signing, deterministic smart contracts, RBAC security protocols, and production deployment blueprints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
